@@ -1,0 +1,618 @@
+===== INFORMATIONS MACHINE =====
+Processeur (nombre de processeurs logiques) : 14
+Version Java : 27.0.1.1
+Système : Windows 10
+Architecture : amd64
+processeur Name
+Intel(R) Core(TM) Ultra 5 125U
+disque SSD
+
+partie 1)resultats mesure sequentielle 
+
+à blanc :
+===== NETTOYAGE SEQUENTIEL =====
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6647 ms
+
+première:
+ NETTOYAGE SEQUENTIEL
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6664 ms
+
+deuxième:
+ NETTOYAGE SEQUENTIEL
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6334 ms
+
+troisième:
+ NETTOYAGE SEQUENTIEL
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6311 ms
+
+quatrième:
+NETTOYAGE SEQUENTIEL
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6401 ms
+
+cinquième :
+ NETTOYAGE SEQUENTIEL
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Durée : 6337 ms
+
+partie 2) résultats threads 
+1- nettoyeur_0, N=1; nettoyeur-0 traite les fichiers d'indice pair : texte_0000.txt, texte_0002.txt :
+** sur blanc
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+nettoyeur-0 traite texte_0000.txt
+nettoyeur-0 traite texte_0001.txt
+nettoyeur-0 traite texte_0002.txt
+nettoyeur-0 traite texte_0003.txt
+nettoyeur-0 traite texte_0004.txt
+.
+nettoyeur-0 traite texte_0098.txt
+nettoyeur-0 traite texte_0099.txt
+
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6528 ms
+
+** execution 1:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6660 ms
+
+** execution 2:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6476 ms
+
+** execution 3:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6570 ms
+
+** execution 4 :
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6496 ms
+
+** exec 5 :
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 1
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 6492 ms
+
+2- N=2:
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+nettoyeur-1 traite texte_0001.txt
+nettoyeur-0 traite texte_0000.txt
+nettoyeur-0 traite texte_0002.txt
+nettoyeur-1 traite texte_0003.txt
+nettoyeur-0 traite texte_0004.txt
+nettoyeur-1 traite texte_0005.txt
+nettoyeur-0 traite texte_0006.txt
+nettoyeur-1 traite texte_0007.txt
+nettoyeur-1 traite texte_0009.txt
+nettoyeur-0 traite texte_0008.txt
+nettoyeur-0 traite texte_0010.txt
+nettoyeur-1 traite texte_0011.txt
+nettoyeur-0 traite texte_0012.txt
+nettoyeur-1 traite texte_0013.txt
+nettoyeur-0 traite texte_0014.txt
+nettoyeur-1 traite texte_0015.txt
+nettoyeur-0 traite texte_0016.txt
+nettoyeur-1 traite texte_0017.txt
+nettoyeur-1 traite texte_0019.txt
+nettoyeur-1 traite texte_0021.txt
+nettoyeur-0 traite texte_0018.txt
+nettoyeur-1 traite texte_0023.txt
+nettoyeur-1 traite texte_0025.txt
+nettoyeur-0 traite texte_0020.txt
+nettoyeur-1 traite texte_0027.txt
+nettoyeur-0 traite texte_0022.txt
+nettoyeur-1 traite texte_0029.txt
+nettoyeur-1 traite texte_0031.txt
+nettoyeur-0 traite texte_0024.txt
+nettoyeur-1 traite texte_0033.txt
+nettoyeur-1 traite texte_0035.txt
+nettoyeur-0 traite texte_0026.txt
+nettoyeur-1 traite texte_0037.txt
+nettoyeur-0 traite texte_0028.txt
+nettoyeur-1 traite texte_0039.txt
+nettoyeur-1 traite texte_0041.txt
+nettoyeur-0 traite texte_0030.txt
+nettoyeur-1 traite texte_0043.txt
+nettoyeur-1 traite texte_0045.txt
+nettoyeur-1 traite texte_0047.txt
+nettoyeur-0 traite texte_0032.txt
+nettoyeur-1 traite texte_0049.txt
+nettoyeur-1 traite texte_0051.txt
+nettoyeur-0 traite texte_0034.txt
+nettoyeur-1 traite texte_0053.txt
+nettoyeur-0 traite texte_0036.txt
+nettoyeur-1 traite texte_0055.txt
+nettoyeur-0 traite texte_0038.txt
+nettoyeur-0 traite texte_0040.txt
+nettoyeur-1 traite texte_0057.txt
+nettoyeur-0 traite texte_0042.txt
+nettoyeur-1 traite texte_0059.txt
+nettoyeur-1 traite texte_0061.txt
+nettoyeur-0 traite texte_0044.txt
+nettoyeur-0 traite texte_0046.txt
+nettoyeur-1 traite texte_0063.txt
+nettoyeur-0 traite texte_0048.txt
+nettoyeur-0 traite texte_0050.txt
+nettoyeur-1 traite texte_0065.txt
+nettoyeur-0 traite texte_0052.txt
+nettoyeur-1 traite texte_0067.txt
+nettoyeur-0 traite texte_0054.txt
+nettoyeur-1 traite texte_0069.txt
+nettoyeur-1 traite texte_0071.txt
+nettoyeur-0 traite texte_0056.txt
+nettoyeur-1 traite texte_0073.txt
+nettoyeur-1 traite texte_0075.txt
+nettoyeur-0 traite texte_0058.txt
+nettoyeur-0 traite texte_0060.txt
+nettoyeur-0 traite texte_0062.txt
+nettoyeur-0 traite texte_0064.txt
+nettoyeur-1 traite texte_0077.txt
+nettoyeur-1 traite texte_0079.txt
+nettoyeur-0 traite texte_0066.txt
+nettoyeur-1 traite texte_0081.txt
+nettoyeur-1 traite texte_0083.txt
+nettoyeur-1 traite texte_0085.txt
+nettoyeur-0 traite texte_0068.txt
+nettoyeur-0 traite texte_0070.txt
+nettoyeur-1 traite texte_0087.txt
+nettoyeur-0 traite texte_0072.txt
+nettoyeur-1 traite texte_0089.txt
+nettoyeur-1 traite texte_0091.txt
+nettoyeur-1 traite texte_0093.txt
+nettoyeur-0 traite texte_0074.txt
+nettoyeur-0 traite texte_0076.txt
+nettoyeur-1 traite texte_0095.txt
+nettoyeur-1 traite texte_0097.txt
+nettoyeur-0 traite texte_0078.txt
+nettoyeur-1 traite texte_0099.txt
+nettoyeur-0 traite texte_0080.txt
+nettoyeur-0 traite texte_0082.txt
+nettoyeur-0 traite texte_0084.txt
+nettoyeur-0 traite texte_0086.txt
+nettoyeur-0 traite texte_0088.txt
+nettoyeur-0 traite texte_0090.txt
+nettoyeur-0 traite texte_0092.txt
+nettoyeur-0 traite texte_0094.txt
+nettoyeur-0 traite texte_0096.txt
+nettoyeur-0 traite texte_0098.txt
+
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 3812 ms
+
+** execution 1 :
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 3711 ms
+
+** execution 2:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 3787 ms
+
+** execution 3:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 4023 ms
+
+** execution 4:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 3826 ms
+
+** execution 5:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 2
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 3744 ms
+
+3- N=4:
+C:\Users\User\Documents\MiniProjet_Java>java -cp bin NettoyageParThread 4
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+nettoyeur-0 traite texte_0000.txt
+nettoyeur-1 traite texte_0001.txt
+nettoyeur-2 traite texte_0002.txt
+nettoyeur-3 traite texte_0003.txt
+nettoyeur-0 traite texte_0004.txt
+nettoyeur-1 traite texte_0005.txt
+nettoyeur-3 traite texte_0007.txt
+nettoyeur-2 traite texte_0006.txt
+nettoyeur-0 traite texte_0008.txt
+nettoyeur-1 traite texte_0009.txt
+nettoyeur-3 traite texte_0011.txt
+nettoyeur-0 traite texte_0012.txt
+nettoyeur-2 traite texte_0010.txt
+nettoyeur-0 traite texte_0016.txt
+nettoyeur-3 traite texte_0015.txt
+nettoyeur-2 traite texte_0014.txt
+nettoyeur-1 traite texte_0013.txt
+nettoyeur-0 traite texte_0020.txt
+nettoyeur-3 traite texte_0019.txt
+nettoyeur-1 traite texte_0017.txt
+nettoyeur-1 traite texte_0021.txt
+nettoyeur-2 traite texte_0018.txt
+nettoyeur-3 traite texte_0023.txt
+nettoyeur-0 traite texte_0024.txt
+nettoyeur-3 traite texte_0027.txt
+nettoyeur-1 traite texte_0025.txt
+nettoyeur-3 traite texte_0031.txt
+nettoyeur-2 traite texte_0022.txt
+nettoyeur-3 traite texte_0035.txt
+nettoyeur-0 traite texte_0028.txt
+nettoyeur-1 traite texte_0029.txt
+nettoyeur-1 traite texte_0033.txt
+nettoyeur-2 traite texte_0026.txt
+nettoyeur-3 traite texte_0039.txt
+nettoyeur-0 traite texte_0032.txt
+nettoyeur-1 traite texte_0037.txt
+nettoyeur-3 traite texte_0043.txt
+nettoyeur-1 traite texte_0041.txt
+nettoyeur-3 traite texte_0047.txt
+nettoyeur-2 traite texte_0030.txt
+nettoyeur-1 traite texte_0045.txt
+nettoyeur-0 traite texte_0036.txt
+nettoyeur-1 traite texte_0049.txt
+nettoyeur-3 traite texte_0051.txt
+nettoyeur-1 traite texte_0053.txt
+nettoyeur-2 traite texte_0034.txt
+nettoyeur-0 traite texte_0040.txt
+nettoyeur-1 traite texte_0057.txt
+nettoyeur-3 traite texte_0055.txt
+nettoyeur-0 traite texte_0044.txt
+nettoyeur-2 traite texte_0038.txt
+nettoyeur-1 traite texte_0061.txt
+nettoyeur-2 traite texte_0042.txt
+nettoyeur-0 traite texte_0048.txt
+nettoyeur-2 traite texte_0046.txt
+nettoyeur-3 traite texte_0059.txt
+nettoyeur-1 traite texte_0065.txt
+nettoyeur-0 traite texte_0052.txt
+nettoyeur-3 traite texte_0063.txt
+nettoyeur-2 traite texte_0050.txt
+nettoyeur-1 traite texte_0069.txt
+nettoyeur-2 traite texte_0054.txt
+nettoyeur-0 traite texte_0056.txt
+nettoyeur-1 traite texte_0073.txt
+nettoyeur-3 traite texte_0067.txt
+nettoyeur-1 traite texte_0077.txt
+nettoyeur-0 traite texte_0060.txt
+nettoyeur-2 traite texte_0058.txt
+nettoyeur-2 traite texte_0062.txt
+nettoyeur-3 traite texte_0071.txt
+nettoyeur-1 traite texte_0081.txt
+nettoyeur-0 traite texte_0064.txt
+nettoyeur-2 traite texte_0066.txt
+nettoyeur-1 traite texte_0085.txt
+nettoyeur-3 traite texte_0075.txt
+nettoyeur-0 traite texte_0068.txt
+nettoyeur-2 traite texte_0070.txt
+nettoyeur-0 traite texte_0072.txt
+nettoyeur-1 traite texte_0089.txt
+nettoyeur-3 traite texte_0079.txt
+nettoyeur-1 traite texte_0093.txt
+nettoyeur-0 traite texte_0076.txt
+nettoyeur-2 traite texte_0074.txt
+nettoyeur-3 traite texte_0083.txt
+nettoyeur-3 traite texte_0087.txt
+nettoyeur-2 traite texte_0078.txt
+nettoyeur-1 traite texte_0097.txt
+nettoyeur-0 traite texte_0080.txt
+nettoyeur-3 traite texte_0091.txt
+nettoyeur-3 traite texte_0095.txt
+nettoyeur-2 traite texte_0082.txt
+nettoyeur-0 traite texte_0084.txt
+nettoyeur-2 traite texte_0086.txt
+nettoyeur-3 traite texte_0099.txt
+nettoyeur-0 traite texte_0088.txt
+nettoyeur-2 traite texte_0090.txt
+nettoyeur-0 traite texte_0092.txt
+nettoyeur-2 traite texte_0094.txt
+nettoyeur-0 traite texte_0096.txt
+nettoyeur-2 traite texte_0098.txt
+
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2311 ms
+
+** execution 1:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2324 ms
+
+** execution 2:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2317 ms
+
+** execution 3:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2366 ms
+
+** execution 4 :
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2444 ms
+
+** execution 5:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 4
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 2379 ms
+
+3- N=8:
+C:\Users\User\Documents\MiniProjet_Java>java -cp bin NettoyageParThread 8
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+nettoyeur-7 traite texte_0007.txt
+nettoyeur-1 traite texte_0001.txt
+nettoyeur-2 traite texte_0002.txt
+nettoyeur-3 traite texte_0003.txt
+nettoyeur-5 traite texte_0005.txt
+nettoyeur-6 traite texte_0006.txt
+nettoyeur-4 traite texte_0004.txt
+nettoyeur-0 traite texte_0000.txt
+nettoyeur-5 traite texte_0013.txt
+nettoyeur-7 traite texte_0015.txt
+nettoyeur-4 traite texte_0012.txt
+nettoyeur-3 traite texte_0011.txt
+nettoyeur-0 traite texte_0008.txt
+nettoyeur-2 traite texte_0010.txt
+nettoyeur-1 traite texte_0009.txt
+nettoyeur-5 traite texte_0021.txt
+nettoyeur-6 traite texte_0014.txt
+nettoyeur-4 traite texte_0020.txt
+nettoyeur-7 traite texte_0023.txt
+nettoyeur-0 traite texte_0016.txt
+nettoyeur-5 traite texte_0029.txt
+nettoyeur-7 traite texte_0031.txt
+nettoyeur-3 traite texte_0019.txt
+nettoyeur-2 traite texte_0018.txt
+nettoyeur-5 traite texte_0037.txt
+nettoyeur-3 traite texte_0027.txt
+nettoyeur-4 traite texte_0028.txt
+nettoyeur-7 traite texte_0039.txt
+nettoyeur-6 traite texte_0022.txt
+nettoyeur-3 traite texte_0035.txt
+nettoyeur-5 traite texte_0045.txt
+nettoyeur-7 traite texte_0047.txt
+nettoyeur-1 traite texte_0017.txt
+nettoyeur-0 traite texte_0024.txt
+nettoyeur-5 traite texte_0053.txt
+nettoyeur-1 traite texte_0025.txt
+nettoyeur-6 traite texte_0030.txt
+nettoyeur-4 traite texte_0036.txt
+nettoyeur-2 traite texte_0026.txt
+nettoyeur-7 traite texte_0055.txt
+nettoyeur-5 traite texte_0061.txt
+nettoyeur-3 traite texte_0043.txt
+nettoyeur-1 traite texte_0033.txt
+nettoyeur-6 traite texte_0038.txt
+nettoyeur-3 traite texte_0051.txt
+nettoyeur-4 traite texte_0044.txt
+nettoyeur-0 traite texte_0032.txt
+nettoyeur-6 traite texte_0046.txt
+nettoyeur-2 traite texte_0034.txt
+nettoyeur-1 traite texte_0041.txt
+nettoyeur-7 traite texte_0063.txt
+nettoyeur-5 traite texte_0069.txt
+nettoyeur-4 traite texte_0052.txt
+nettoyeur-6 traite texte_0054.txt
+nettoyeur-3 traite texte_0059.txt
+nettoyeur-0 traite texte_0040.txt
+nettoyeur-1 traite texte_0049.txt
+nettoyeur-4 traite texte_0060.txt
+nettoyeur-5 traite texte_0077.txt
+nettoyeur-1 traite texte_0057.txt
+nettoyeur-3 traite texte_0067.txt
+nettoyeur-2 traite texte_0042.txt
+nettoyeur-7 traite texte_0071.txt
+nettoyeur-0 traite texte_0048.txt
+nettoyeur-4 traite texte_0068.txt
+nettoyeur-6 traite texte_0062.txt
+nettoyeur-1 traite texte_0065.txt
+nettoyeur-3 traite texte_0075.txt
+nettoyeur-5 traite texte_0085.txt
+nettoyeur-6 traite texte_0070.txt
+nettoyeur-2 traite texte_0050.txt
+nettoyeur-0 traite texte_0056.txt
+nettoyeur-7 traite texte_0079.txt
+nettoyeur-1 traite texte_0073.txt
+nettoyeur-4 traite texte_0076.txt
+nettoyeur-2 traite texte_0058.txt
+nettoyeur-1 traite texte_0081.txt
+nettoyeur-7 traite texte_0087.txt
+nettoyeur-2 traite texte_0066.txt
+nettoyeur-1 traite texte_0089.txt
+nettoyeur-3 traite texte_0083.txt
+nettoyeur-1 traite texte_0097.txt
+nettoyeur-0 traite texte_0064.txt
+nettoyeur-4 traite texte_0084.txt
+nettoyeur-6 traite texte_0078.txt
+nettoyeur-5 traite texte_0093.txt
+nettoyeur-7 traite texte_0095.txt
+nettoyeur-3 traite texte_0091.txt
+nettoyeur-2 traite texte_0074.txt
+nettoyeur-4 traite texte_0092.txt
+nettoyeur-3 traite texte_0099.txt
+nettoyeur-0 traite texte_0072.txt
+nettoyeur-6 traite texte_0086.txt
+nettoyeur-2 traite texte_0082.txt
+nettoyeur-2 traite texte_0090.txt
+nettoyeur-0 traite texte_0080.txt
+nettoyeur-6 traite texte_0094.txt
+nettoyeur-2 traite texte_0098.txt
+nettoyeur-0 traite texte_0088.txt
+nettoyeur-0 traite texte_0096.txt
+
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1671 ms
+
+** execution 1:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1661 ms
+
+** exeecution 2:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1633 ms
+
+** execution 3:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1649 ms
+
+** execution 4:
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1638 ms
+
+**execution 5: 
+===== NETTOYAGE AVEC EXTENDS THREAD =====
+Nombre de threads : 8
+Fichiers traités : 100
+Lignes lues : 929851
+Lignes écrites : 836774
+Mots écrits : 7315294
+Erreurs : aucune
+Durée : 1676 ms
